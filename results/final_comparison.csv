@@ -1,0 +1,3 @@
+Attack_Type,ESR,PVR,Samples_Attempted,Valid_Candidates,Successful_Evasion,Prediction_Changes
+Feature-Space (FGSM),0.5119,0.1,100,N/A,51,N/A
+Protocol-Aware,0.10526315789473684,1.0,76,76,8,63
